@@ -1,0 +1,58 @@
+===== ls -la ~ =====
+total 68
+drwxr-x--- 10 mayank_2009 mayank_2009 4096 Dec  4 15:29 .
+drwxr-xr-x  3 root        root        4096 Oct 26 06:08 ..
+-rw-------  1 mayank_2009 mayank_2009 5754 Dec  4 08:38 .bash_history
+-rw-r--r--  1 mayank_2009 mayank_2009  220 Oct 26 06:08 .bash_logout
+-rw-r--r--  1 mayank_2009 mayank_2009 3771 Oct 26 06:08 .bashrc
+drwxr-x---  4 mayank_2009 mayank_2009 4096 Oct 26 06:10 .cache
+drwxr-x---  4 mayank_2009 mayank_2009 4096 Oct 30 16:18 .config
+-rw-r--r--  1 mayank_2009 mayank_2009   53 Dec  4 15:26 .gitconfig
+drwxr-xr-x  2 mayank_2009 mayank_2009 4096 Oct 26 06:10 .landscape
+-rw-------  1 mayank_2009 mayank_2009   20 Dec  4 15:29 .lesshst
+drwx------  3 mayank_2009 mayank_2009 4096 Oct 30 08:10 .local
+-rw-rw-r--  1 mayank_2009 mayank_2009    0 Dec  4 15:24 .motd_shown
+-rw-r--r--  1 mayank_2009 mayank_2009  807 Oct 26 06:08 .profile
+drwxr-xr-x  8 mayank_2009 mayank_2009 4096 Dec  4 15:26 DeveloperPortfolio
+drwxr-xr-x  7 mayank_2009 mayank_2009 4096 Oct 30 14:26 Downloads
+drwxr-xr-x  2 mayank_2009 mayank_2009 4096 Oct 30 14:04 cse103_backups
+drwxr-xr-x  3 mayank_2009 mayank_2009 4096 Oct 26 06:11 cse103_lab
+
+===== ps aux | head -10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24304 15336 ?        Ss   15:24   0:00 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  15:24   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   15:24   0:00 init-watcher
+root           7  0.0  0.0   3852  2448 hvc0     Sl+  15:24   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          47  0.0  0.2  50680 17260 ?        S<s  15:24   0:00 /usr/lib/systemd/systemd-journald
+systemd+      79  0.0  0.1  22292 14504 ?        Ss   15:24   0:00 /usr/lib/systemd/systemd-resolved
+root          86  0.0  0.1  34852 12044 ?        Ss   15:24   0:00 /usr/lib/systemd/systemd-udevd
+root         153  0.0  0.0   2888  2016 ?        Ss   15:24   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         154  0.0  0.0   4472  3156 ?        Ss   15:24   0:00 /usr/sbin/cron -f -P
+
+===== df -h =====
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         475G  253G  222G  54% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            3.8G   40K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  552K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G   80K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G   80K  3.8G   1% /mnt/wslg/doc
+C:\             475G  253G  222G  54% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.8G     0  3.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           767M   12K  767M   1% /run/user/1000
+
+===== free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       640Mi       6.7Gi       4.1Mi       309Mi       6.9Gi
+Swap:          2.0Gi          0B       2.0Gi
