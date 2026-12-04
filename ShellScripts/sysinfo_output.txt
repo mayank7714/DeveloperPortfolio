@@ -1,0 +1,19 @@
+==============================================
+ Name: Mayank Prasad | Roll No: 2601730119
+ Date: Fri Dec  4 16:43:10 UTC 2026
+==============================================
+
+--- CPU Information ---
+Model: Intel(R) Core(TM) Ultra 5 225H
+Cores: 14
+
+--- Memory Information ---
+Total Memory: 7.5Gi
+Used Memory : 640Mi
+
+--- Top 3 Processes by CPU ---
+/usr/lib/systemd/systemd-resolved (CPU: 0.0%)
+/usr/sbin/rsyslogd (CPU: 0.0%)
+login (CPU: 0.0%)
+
+Report generated successfully.
